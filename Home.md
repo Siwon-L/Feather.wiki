@@ -1,1 +1,1 @@
-# Welcome to the Feather wiki!
+Welcome to the Feather wiki!
